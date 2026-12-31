@@ -2535,7 +2535,7 @@
 - [navdeep-G/setup.py](https://github.com/navdeep-G/setup.py) - 📦 A Human's Ultimate Guide to setup.py.
 - [rsms/inter](https://github.com/rsms/inter) - The Inter font family
 - [boz/abconfig](https://github.com/boz/abconfig) - 
-- [Diaoul/subliminal](https://github.com/Diaoul/subliminal) - Subtitles, faster than your thoughts
+- [subliminal-org/subliminal](https://github.com/subliminal-org/subliminal) - Subtitles, faster than your thoughts
 - [jbouzekri/workstation](https://github.com/jbouzekri/workstation) - Ansible provisioning for my Ubuntu computer
 - [tomasbasham/ratelimit](https://github.com/tomasbasham/ratelimit) - API Rate Limit Decorator
 - [LazoVelko/Pokemon-Terminal](https://github.com/LazoVelko/Pokemon-Terminal) - Pokemon terminal themes.
